@@ -1,4 +1,4 @@
-## 1. Source the data
+### 1. Source the data
 [Shapefiles](http://en.wikipedia.org/wiki/Shapefile) are the standard data format for describing geospatial information: we'll need a shapefile containing all the UK postcode area polygons.
 
 The easiest way is obviously to buy a set of shapefiles from the [O/S](http://www.ordnancesurvey.co.uk/), but if you're creating a demonstration, or proof-of-concept, then the expense may be hard to justify. The following steps to cobble together an appropriate dataset are a bit tedious, and are to be avoided if at all possible.
@@ -6,12 +6,12 @@ The easiest way is obviously to buy a set of shapefiles from the [O/S](http://ww
 A quick Google brings up http://random.dev.openstreetmap.org/postcode_shapes/, which looks like it contains what we're after: [postcode-XX.shp](http://random.dev.openstreetmap.org/postcode_shapes/postcode-XX.shp), [postcode-XX.dbf](http://random.dev.openstreetmap.org/postcode_shapes/postcode-XX.dbf) & [postcode-XX.shx](http://random.dev.openstreetmap.org/postcode_shapes/postcode-XX.shx) (a shapefile is actually a set of files that together describe the geometries).
 
 
-## 2. View the data
+### 2. View the data
 Before we go any further, let's have a look at what we've got: download, install  & run [QGIS](http://qgis.org/); then add a vector layer containing the downloaded the .shp file (hit ![](wiki/QGIS-Add Vector Layer.gif) or click Layer > "Add Vector Layer"), select "EPSG:3395" as the [Coordinate Reference System](http://en.wikipedia.org/wiki/Spatial_reference_system) (CRS), and you should see something like:
 
 ![](wiki/QGIS-UK Postcode Areas.gif)
 
-## 3. Clean the data
+### 3. Clean the data
 
 There are a couple of problems with the shapefile as it is:
 
@@ -56,7 +56,7 @@ Let's make sure we've managed to retain the postcode fields - in QGIS, right-cli
 ![](wiki/QGIS-UK Postcode Areas Cleaned.gif)
 
 
-## 4. Simplify Geometries
+### 4. Simplify Geometries
 
 We can simplify the geometries greatly to reduce the filesize - drag the .shp file over to http://www.mapshaper.org/ & simplify to 10%; export as shapefile, and extract the downloaded ZIP containing the simplified .shp & .shx files over the top of the existing ones (leaving the other files in the shapefile set in place).
 
