@@ -1,6 +1,6 @@
 ## 1 Source the data
 
-![alt text](wiki/images/uk-postcode-area-step-4.GIF "UK postcode choropleth")
+![alt text](uk-postcode-area-step-4.gif "UK postcode choropleth")
 
 [Shapefiles](http://en.wikipedia.org/wiki/Shapefile) are the standard data format for describing geospatial information: we'll need a shapefile containing all the UK postcode area polygons.
 
