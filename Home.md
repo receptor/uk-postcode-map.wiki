@@ -1,5 +1,7 @@
 ## 1 Source the data
 
+![alt text](images/uk-postcode-area-step-4.GIF "UK postcode choropleth")
+
 [Shapefiles](http://en.wikipedia.org/wiki/Shapefile) are the standard data format for describing geospatial information: we'll need a shapefile containing all the UK postcode area polygons.
 
 The easiest way is obviously to buy a set of shapefiles from the [O/S](http://www.ordnancesurvey.co.uk/), but if we're creating a demonstration, or proof-of-concept, then the expense may be hard to justify. The following steps to cobble together an appropriate dataset are a bit tedious, and are to be avoided if at all possible.
@@ -74,4 +76,3 @@ topojson --id-property NAME -o uk-postcode-area.json uk-postcode-area.shp
 Note that we set the NAME field to be the id for each shape.
 
 Without the simplifying we'd have had a 223KB .json file, rather than the 48KB - making our map a bit more browser-friendly.
-
