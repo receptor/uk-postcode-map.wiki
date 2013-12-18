@@ -49,7 +49,7 @@ Now we can process the intersection - in QGIS, select Vector > "Geoprocessing To
 
 !{}(QGIS-UKPostcodeAreas-Intersected.gif)
 
-Looks like we've intersected a bit of Ireland into a UK postcode - we can use QGIS in edit ( !QGIS-Edit.GIF|border=0!) mode to select ( ![](QGIS-Select.gif)),then delete ( ![](QGIS-Delete.gif) the feature.
+Looks like we've intersected a bit of Ireland into a UK postcode - we can use QGIS in edit ![](QGIS-Edit.gif) mode to select ![](QGIS-Select.gif),then delete ![](QGIS-Delete.gif) the feature.
 
 Let's make sure we've managed to retain the postcode fields - in QGIS, right-click on the layer in the TOC, select Properties and then, under the Labels tab, check the "Display labels" box & select the "NAME" field as the label:
 
