@@ -47,7 +47,7 @@ Before we process the intersection, we need to make the UK one geometry (otherwi
 
 Now we can process the intersection - in QGIS, select Vector > "Geoprocessing Tools" > "Intersect" & select our 2 shapefiles as the input layers (gbr_irl_unionist.shp & uk-postcode-area-polygons.shp).  Adding the new shapefile ("uk-postcode-area.shp") to QGIS gives us:
 
-!{}(wiki/QGIS-UKPostcodeAreas-Intersected.gif)
+![](wiki/QGIS-UKPostcodeAreas-Intersected.gif)
 
 Looks like we've intersected a bit of Ireland into a UK postcode - we can use QGIS in edit ![](wiki/QGIS-Edit.gif) mode to select ![](wiki/QGIS-Select.gif),then delete ![](wiki/QGIS-Delete.gif) the feature.
 
