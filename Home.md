@@ -1,4 +1,4 @@
-## 1 Source the data
+## 1. Source the data
 [Shapefiles](http://en.wikipedia.org/wiki/Shapefile) are the standard data format for describing geospatial information: we'll need a shapefile containing all the UK postcode area polygons.
 
 The easiest way is obviously to buy a set of shapefiles from the [O/S](http://www.ordnancesurvey.co.uk/), but if you're creating a demonstration, or proof-of-concept, then the expense may be hard to justify. The following steps to cobble together an appropriate dataset are a bit tedious, and are to be avoided if at all possible.
