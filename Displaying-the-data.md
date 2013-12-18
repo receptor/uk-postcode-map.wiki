@@ -143,4 +143,4 @@ We can now see those character values, represented as colours on our choropleth:
 
 ![](uk-postcode-area-step-4.gif)
 
-We're not going to win a [information is beautiful award|http://www.informationisbeautifulawards.com/], but it's much better than a table.
+We're not going to win a [information is beautiful award](http://www.informationisbeautifulawards.com/), but it's much better than a table.
