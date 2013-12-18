@@ -2,7 +2,7 @@
 
 [[uk-postcode-area-step-4.gif]]
 
-![](uk-postcode-area-step-4.gif)
+![](wiki/uk-postcode-area-step-4.gif)
 
 [Shapefiles](http://en.wikipedia.org/wiki/Shapefile) are the standard data format for describing geospatial information: we'll need a shapefile containing all the UK postcode area polygons.
 
