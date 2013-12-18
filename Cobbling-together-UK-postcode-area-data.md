@@ -7,9 +7,9 @@ A quick Google brings up http://random.dev.openstreetmap.org/postcode_shapes/, w
 
 
 ### 2. View the data
-Before we go any further, let's have a look at what we've got: download, install  & run [QGIS](http://qgis.org/); then add a vector layer containing the downloaded the .shp file (hit ![](wiki/QGIS-Add Vector Layer.gif) or click Layer > "Add Vector Layer"), select "EPSG:3395" as the [Coordinate Reference System](http://en.wikipedia.org/wiki/Spatial_reference_system) (CRS), and you should see something like:
+Before we go any further, let's have a look at what we've got: download, install  & run [QGIS](http://qgis.org/); then add a vector layer containing the downloaded the .shp file (hit ![](QGIS-Add Vector Layer.gif) or click Layer > "Add Vector Layer"), select "EPSG:3395" as the [Coordinate Reference System](http://en.wikipedia.org/wiki/Spatial_reference_system) (CRS), and you should see something like:
 
-![](wiki/QGIS-UK Postcode Areas.gif)
+![](QGIS-UK Postcode Areas.gif)
 
 ### 3. Clean the data
 
@@ -41,19 +41,19 @@ Note, the '-select ""' parameter is so as not to copy any data-fields to the new
 
 Add this as a new layer, and we should now have something like:
 
-![](wiki/QGIS-UKPostcodeAreas-Coastline.gif)
+![](QGIS-UKPostcodeAreas-Coastline.gif)
 
 Before we process the intersection, we need to make the UK one geometry (otherwise postcode areas on the edge of boundaries will get confused).  In QGIS, select Vector > "Geoprocessing Tools" > Dissolve: selecting all data-fields & specifying the output shapefile as "gbr_irl_unionist.shp".
 
 Now we can process the intersection - in QGIS, select Vector > "Geoprocessing Tools" > "Intersect" & select our 2 shapefiles as the input layers (gbr_irl_unionist.shp & uk-postcode-area-polygons.shp).  Adding the new shapefile ("uk-postcode-area.shp") to QGIS gives us:
 
-![](wiki/QGIS-UKPostcodeAreas-Intersected.gif)
+![](QGIS-UKPostcodeAreas-Intersected.gif)
 
-Looks like we've intersected a bit of Ireland into a UK postcode - we can use QGIS in edit ![](wiki/QGIS-Edit.gif) mode to select ![](wiki/QGIS-Select.gif),then delete ![](wiki/QGIS-Delete.gif) the feature.
+Looks like we've intersected a bit of Ireland into a UK postcode - we can use QGIS in edit ![](QGIS-Edit.gif) mode to select ![](QGIS-Select.gif),then delete ![](QGIS-Delete.gif) the feature.
 
 Let's make sure we've managed to retain the postcode fields - in QGIS, right-click on the layer in the TOC, select Properties and then, under the Labels tab, check the "Display labels" box & select the "NAME" field as the label:
 
-![](wiki/QGIS-UK Postcode Areas Cleaned.gif)
+![](QGIS-UK Postcode Areas Cleaned.gif)
 
 
 ### 4. Simplify Geometries
